@@ -4,4 +4,4 @@ This repo contains useful **UNSUPPORTED** technical tools (i.e. use at your own 
 
 # Contents
 
-[BlueKai Extender Tampermonkey script](https://github.com/bluekaisec/plugins/wiki/How-to-add-BlueKai-Extended-UI-Tampermonkey-script)
+[BlueKai Extender Tampermonkey script](https://github.com/bluekaisec/plugins/wiki/How-to-add-BlueKai-Extender-Tampermonkey-script)
