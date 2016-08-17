@@ -1,0 +1,18 @@
+# What is this?
+This is a script which will add extra functionality to the BlueKai UI. It will allow you to perform tasks such as:
+
+- Uploading 1,000s of categories at once
+- Hotkeys to the UI
+- Uploading 1,000s of rules at once
+
+# How do I add?
+First, install Tampermonkey for your browser:
+
+[Install TamperMonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=en)
+
+Then, click to install the Tampermonkey script:
+
+[BlueKai Extended Tampermonkey script](https://github.com/bluekaisec/plugins/raw/master/Tampermonkey%20Scripts/BlueKai%20Extender.user.js)
+
+# How do I contribute?
+If you want to contribute to script and add your own features to it, ask for access to this repo in the "SEC EMEA" HipChat room and we will give you access.
