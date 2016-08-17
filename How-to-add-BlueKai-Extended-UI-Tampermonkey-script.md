@@ -1,9 +1,12 @@
 # What is this?
-This is a script which will add extra functionality to the BlueKai UI. It will allow you to perform tasks such as:
+This is a script which will add extra **UNSUPPORTED** functionality to the BlueKai UI. It will allow you to perform tasks such as:
 
-- Uploading 1,000s of categories at once
-- Hotkeys to the UI
-- Uploading 1,000s of rules at once
+_Hotkeys to the UI_
+![](https://s3.postimg.org/o34wt7zs3/Screen_Shot_2016_08_17_at_09_58_40.png)
+_Uploading 1,000s of rules and categories at once_
+![](https://s3.postimg.io/ry8avsixv/Screen_Shot_2016_08_17_at_09_58_31.png)
+
+It is being added to all of the time to give more functionality.
 
 # How do I add?
 First, install Tampermonkey for your browser:
