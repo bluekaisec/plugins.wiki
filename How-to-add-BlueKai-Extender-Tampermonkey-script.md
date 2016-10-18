@@ -4,7 +4,7 @@ This is a script which will add extra **UNSUPPORTED** functionality to the BlueK
 _Hotkeys to the UI_
 ![](https://s3.postimg.org/o34wt7zs3/Screen_Shot_2016_08_17_at_09_58_40.png)
 _Uploading 1,000s of rules and categories at once_
-![](https://s3.postimg.io/ry8avsixv/Screen_Shot_2016_08_17_at_09_58_31.png)
+![](https://s3.postimg.org/ry8avsixv/Screen_Shot_2016_08_17_at_09_58_31.png)
 _Exporting all self-class category IDs if you need to import rules against categories_
 ![](http://s13.postimg.org/uaoqfrynb/Screen_Shot_2016_09_23_at_15_41_24.png)
 
