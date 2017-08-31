@@ -23,3 +23,36 @@ Then, click to install the Tampermonkey script:
 
 # How do I contribute?
 If you want to contribute to script and add your own features to it, ask for access to this repo in the "SEC EMEA" HipChat room and we will give you access.
+
+# Release notes
+v1.57 (roshan.gonsalkorale@oracle.com)
+- Adding better logging for API rule fails
+- Adding in handling for API 
+
+v1.56 (roshan.gonsalkorale@oracle.com)
+- Adding Site ID filters for rules
+
+v1.55 (roshan.gonsalkorale@oracle.com)
+- Updating fix to rule/category updaters to force operators to lowercase and also only use partner ID once
+
+
+v1.54 (roshan.gonsalkorale@oracle.com)
+- Updating rule updater to use CSV
+
+v1.53 (roshan.gonsalkorale@oracle.com)
+- Updating logging call numbers to be accurate
+
+
+v1.52 (roshan.gonsalkorale@oracle.com)
+- Adding mutex, analytics and nav only flag ingest
+
+
+v1.51 (roshan.gonsalkorale@oracle.com)
+- Adding warning for bulk category importer
+
+
+v1.5 (roshan.gonsalkorale@oracle.com)
+- Added rule import too
+
+v1.4 (roshan.gonsalkorale@oracle.com)
+- Added note and description import to bulk category adder
